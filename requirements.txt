@@ -1,0 +1,5 @@
+crewai[litellm]==1.15.49
+streamlit==1.66.1
+chromadb==1.5.9
+litellm==1.105.3
+pydantic==2.12.5
